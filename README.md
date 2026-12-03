@@ -2,6 +2,14 @@
 
 A Flutter trading-app assignment demonstrating mock live market prices, watchlists, Buy/Sell order execution, holdings, and order history. The app uses a local mock market feed and local persistence; it does not connect to a real broker or execute real trades.
 
+# Project Repository
+
+-GitHub: https://github.com/12345dilip/021-trading-app
+
+# Walkthrough Video
+
+-Demo Video: Watch 021 Trading App Walkthrough
+
 ## Features
 
 - **Watchlists:** Create, rename, and delete watchlists; add/remove stocks; reorder stocks; persist watchlists locally.
@@ -78,9 +86,20 @@ Do not show real account credentials or personal information in the recording.
 
 ## Assignment submission checklist
 
-- [ ] Push the complete source to a **public** GitHub repository.
-- [ ] Confirm the repository includes `lib/`, `test/`, `pubspec.yaml`, `pubspec.lock`, `analysis_options.yaml`, and this `README.md`.
-- [ ] Confirm a fresh clone can run with `flutter pub get && flutter run`.
-- [ ] Run `flutter analyze` and `flutter test`; include the latest results in your submission notes if requested.
-- [ ] Record and attach the walkthrough video.
-- [ ] Share the GitHub repository URL and walkthrough video URL with the assignment contact.
+- [*] Push the complete source to a **public** GitHub repository.
+- [*] Confirm the repository includes `lib/`, `test/`, `pubspec.yaml`, `pubspec.lock`, `analysis_options.yaml`, and this `README.md`.
+- [*] Confirm a fresh clone can run with `flutter pub get && flutter run`.
+- [*] Run `flutter analyze` and `flutter test`; include the latest results in your submission notes if requested.
+- [*] Record and attach the walkthrough video.
+- [*] Share the GitHub repository URL and walkthrough video URL with the assignment contact.
+
+# Final Submission Links
+
+# GitHub Repository:
+
+- https://github.com/12345dilip/021-trading-app
+
+# Walkthrough Video:
+
+- https://drive.google.com/file/d/1nJX8r0xb0qWKdX2Chdmj5FYjLJ2-LE2I/view?usp=sharing
+
