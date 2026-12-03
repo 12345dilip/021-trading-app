@@ -8,7 +8,7 @@ A Flutter trading-app assignment demonstrating mock live market prices, watchlis
 
 # Walkthrough Video
 
--Demo Video: Watch 021 Trading App Walkthrough
+-Demo Video: https://drive.google.com/file/d/1nJX8r0xb0qWKdX2Chdmj5FYjLJ2-LE2I/view?usp=sharing
 
 ## Features
 
